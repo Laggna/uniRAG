@@ -32,7 +32,7 @@ Prereqs: Python 3.10+, Node 18+, [Ollama](https://ollama.com) with `ollama pull 
 ```bash
 # backend
 cd backend
-python -m venv venv && venv\\Scripts\\activate      # Windows
+python -m venv venv && venv\Scripts\activate      # Windows
 pip install -r requirements.txt python-pptx
 cp ../.env.example .env                           # set ADMIN_TOKEN
 python main.py                                    # http://localhost:8001
