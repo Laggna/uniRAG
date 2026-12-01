@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowLeft, Shield, Eye, EyeOff, Lock, RefreshCw, Trash2, Upload, Search, FileText, File } from 'lucide-react'
-import useTheme from '../hooks/useTheme'
 import toast from 'react-hot-toast'
 import axios from 'axios'
 
@@ -33,7 +32,6 @@ function StatCard({ label, value, color }) {
 }
 
 export default function AdminDashboard() {
-  const { theme } = useTheme()
   const [token, setToken] = useState(() => localStorage.getItem(ADMIN_TOKEN_KEY) || '')
   const [tokenInput, setTokenInput] = useState('')
   const [showToken, setShowToken] = useState(false)
